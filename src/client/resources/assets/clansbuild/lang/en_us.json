@@ -1,0 +1,22 @@
+{
+	"key.category.clansbuild.main": "Clansbuild",
+	"key.clansbuild.use_rune_1": "Use Rune 1",
+	"key.clansbuild.use_rune_2": "Use Rune 2",
+
+	"config.clansbuild.title": "Clansbuild",
+	"config.clansbuild.vis_bar": "Vis Bar",
+	"config.clansbuild.cooldown_orientation": "Cooldown Bar",
+	"config.clansbuild.cooldown_anchor": "Cooldown Position",
+	"config.clansbuild.cooldown_offset_x": "Cooldown Offset X",
+	"config.clansbuild.cooldown_offset_y": "Cooldown Offset Y",
+	"config.clansbuild.orientation.horizontal": "Horizontal",
+	"config.clansbuild.orientation.vertical": "Vertical",
+	"config.clansbuild.anchor.top_left": "Top Left",
+	"config.clansbuild.anchor.top_center": "Top Center",
+	"config.clansbuild.anchor.top_right": "Top Right",
+	"config.clansbuild.anchor.middle_left": "Middle Left",
+	"config.clansbuild.anchor.middle_right": "Middle Right",
+	"config.clansbuild.anchor.bottom_left": "Bottom Left",
+	"config.clansbuild.anchor.bottom_center": "Bottom Center",
+	"config.clansbuild.anchor.bottom_right": "Bottom Right"
+}

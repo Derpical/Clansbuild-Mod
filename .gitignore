@@ -22,3 +22,19 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+!gradle/wrapper/gradle-wrapper.jar
+
+# gradle / IDEs / Fabric
+.gradle/
+build/
+out/
+classes/
+run/
+.idea/
+*.iml
+.vscode/
+.settings/
+bin/
+.classpath
+.project
+*.DS_Store
